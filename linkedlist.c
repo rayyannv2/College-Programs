@@ -307,4 +307,8 @@ int main(void)
     }
 
     return 0;
+<<<<<<< HEAD
 }
+=======
+}    
+>>>>>>> b8b4faa6fd7db37fd74a7990f6e5f1d47d9b1e69
